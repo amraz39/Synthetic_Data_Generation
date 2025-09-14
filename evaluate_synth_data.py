@@ -5,7 +5,7 @@ input_data_file = 'retail_dataset.csv'
 backup_orig_data = pd.read_csv(input_data_file)
 
 # Load synthetic data
-synthetic_data_file = 'synthetic_retail_data.csv'
+synthetic_data_file = 'synthetic_retail_data_corrected.csv'
 df_synthetic = pd.read_csv(synthetic_data_file)
 df_original = backup_orig_data  # Assuming you backed up the original data
 
